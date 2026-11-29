@@ -126,12 +126,6 @@ python -m unittest discover -s tests -v
 python scripts/audit_release.py
 ```
 
-## Reference result
-
-The locked historical early-V15 checkpoint achieved an accuracy of `0.9259` and a
-Macro-F1 of `0.8893` on 54 paired test patients. These aggregate values are included
-for context only. The checkpoint and patient-level predictions are not distributed.
-
 ## Reproducibility boundary
 
 The code preserves the early-V15 computation and hyperparameters, but a public user
