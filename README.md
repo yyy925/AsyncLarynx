@@ -128,7 +128,7 @@ python scripts/audit_release.py
 
 ## Reproducibility boundary
 
-The code preserves the early-V15 computation and hyperparameters, but a public user
+The code preserves the model computation and hyperparameters, but a public user
 must provide independently authorized data and trained expert checkpoints. Exact
 numerical reproduction also depends on the private patient split and preprocessing
 assets, which are intentionally not published. See
