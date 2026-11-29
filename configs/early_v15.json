@@ -1,0 +1,51 @@
+{
+  "classes": ["high-risk", "low-risk", "no-lesion"],
+  "video": {
+    "frames_per_window": 32,
+    "frame_stride": 1,
+    "sliding_window_step": 16,
+    "token_dim": 521,
+    "max_patient_tokens": 64
+  },
+  "audio": {
+    "backbone": "microsoft/wavlm-base-plus",
+    "sample_rate": 16000,
+    "mel_bins": 80,
+    "phrase_frames": 800,
+    "chunk_seconds": 6.0,
+    "max_chunks": 3,
+    "token_dim": 192,
+    "max_patient_tokens": 18
+  },
+  "fusion": {
+    "decoder": "Qwen/Qwen3-0.6B",
+    "video_queries": 6,
+    "audio_queries": 6,
+    "resampler_layers": 2,
+    "attention_heads": 4,
+    "patient_interaction_layers": 1,
+    "bridge_dim": 256,
+    "semantic_dim": 256
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16.0,
+    "dropout": 0.05,
+    "last_layers": 4,
+    "targets": ["q_proj", "k_proj", "v_proj", "o_proj"]
+  },
+  "training": {
+    "cached_epochs": 60,
+    "online_epochs": 8,
+    "batch_size": 4,
+    "online_batch_size": 2,
+    "gradient_accumulation": 4,
+    "fusion_learning_rate": 0.0002,
+    "online_fusion_learning_rate": 0.00005,
+    "lora_learning_rate": 0.00001,
+    "audio_learning_rate": 0.00001,
+    "validation_ratio": 0.2,
+    "seed": 42
+  }
+}
+
