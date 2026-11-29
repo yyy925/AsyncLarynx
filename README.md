@@ -1,14 +1,5 @@
 # Paired Audio-Visual Laryngeal Diagnosis
 
-This repository contains the source code for the paired audio-visual diagnosis model
-referred to as **early V15** in the development project. The released method operates
-on paired, asynchronously acquired laryngoscopy videos and fixed-phrase outpatient
-speech. It predicts one patient-level label: high-risk lesion, low-risk lesion, or
-no lesion.
-
-The release does not include clinical data, patient identifiers, split lists, cached
-features, trained checkpoints, or patient-level predictions.
-
 ## Method overview
 
 1. PADSNet encodes 32-frame laryngoscopy windows into visual evidence tokens.
