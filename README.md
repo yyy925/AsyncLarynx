@@ -1,4 +1,4 @@
-# Paired Audio-Visual Laryngeal Diagnosis
+# Temporally Asynchronous Video-Audio Fusion for Patient-Level Laryngeal Lesion Classification
 
 ## Method overview
 
